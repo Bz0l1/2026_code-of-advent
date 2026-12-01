@@ -1,0 +1,14 @@
+C:\Users\z0l1\Documents\Prog\2026_code-of-advent\day_one\bin\Debug\net10.0\day_one.exe
+C:\Users\z0l1\Documents\Prog\2026_code-of-advent\day_one\bin\Debug\net10.0\day_one.deps.json
+C:\Users\z0l1\Documents\Prog\2026_code-of-advent\day_one\bin\Debug\net10.0\day_one.runtimeconfig.json
+C:\Users\z0l1\Documents\Prog\2026_code-of-advent\day_one\bin\Debug\net10.0\day_one.dll
+C:\Users\z0l1\Documents\Prog\2026_code-of-advent\day_one\bin\Debug\net10.0\day_one.pdb
+C:\Users\z0l1\Documents\Prog\2026_code-of-advent\day_one\obj\Debug\net10.0\day_one.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\z0l1\Documents\Prog\2026_code-of-advent\day_one\obj\Debug\net10.0\day_one.AssemblyInfoInputs.cache
+C:\Users\z0l1\Documents\Prog\2026_code-of-advent\day_one\obj\Debug\net10.0\day_one.AssemblyInfo.cs
+C:\Users\z0l1\Documents\Prog\2026_code-of-advent\day_one\obj\Debug\net10.0\day_one.csproj.CoreCompileInputs.cache
+C:\Users\z0l1\Documents\Prog\2026_code-of-advent\day_one\obj\Debug\net10.0\day_one.dll
+C:\Users\z0l1\Documents\Prog\2026_code-of-advent\day_one\obj\Debug\net10.0\refint\day_one.dll
+C:\Users\z0l1\Documents\Prog\2026_code-of-advent\day_one\obj\Debug\net10.0\day_one.pdb
+C:\Users\z0l1\Documents\Prog\2026_code-of-advent\day_one\obj\Debug\net10.0\day_one.genruntimeconfig.cache
+C:\Users\z0l1\Documents\Prog\2026_code-of-advent\day_one\obj\Debug\net10.0\ref\day_one.dll
