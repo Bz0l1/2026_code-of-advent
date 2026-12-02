@@ -1,2 +1,7 @@
 .vscode
 day_one.sln 
+day_one
+day_two
+node_modules
+day_one/obj/Debug/net10.0/day_one.AssemblyInfoInputs.cache
+day_one/obj/Debug/net10.0/day_one.AssemblyInfo.cs
